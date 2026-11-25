@@ -8,6 +8,7 @@ Deskripsi    : Program OOP untuk menghitung gaji harian dan lembur pegawai serta
                menggunakan inheritance dan polymorphism. Data dikelola dalam Array of Object berbasis
                Queue dengan operasi enqueue, dequeue, tampilkan, lihat front, dan searching.
 */
+
 #include <iostream>
 #include <iomanip>
 #include <string>
